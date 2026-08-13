@@ -1,0 +1,3 @@
+- [x] Modernize layout in `fragment_cadastro_pessoa.xml`
+- [x] Fix syntax errors and implement `MaterialDatePicker` in `CadastroPessoaFragment.java`
+- [x] Verify build status

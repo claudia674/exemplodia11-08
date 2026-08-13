@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_cadastros">
+
+    <fragment
+        android:id="@+id/nav_transform"
+        android:name="com.example.exemplomanha.ui.transform.TransformFragment"
+        android:label="@string/menu_transform"
+        tools:layout="@layout/fragment_transform" />
+    <fragment
+        android:id="@+id/nav_cadastros"
+        android:name="com.example.exemplomanha.ui.cadastros.CadastrosFragment"
+        android:label="@string/cadastros_cadastros"
+        tools:layout="@layout/fragment_cadastros" />
+    <fragment
+        android:id="@+id/nav_cadastroPessoa"
+        android:name="com.example.exemplomanha.ui.cadastros.CadastroPessoaFragment"
+        android:label="@string/cadastros_CadastroPessoa"
+        tools:layout="@layout/fragment_cadastro_pessoa" />
+
+    <fragment
+        android:id="@+id/nav_reflow"
+        android:name="com.example.exemplomanha.ui.reflow.ReflowFragment"
+        android:label="@string/menu_reflow"
+        tools:layout="@layout/fragment_reflow" />
+
+    <fragment
+        android:id="@+id/nav_slideshow"
+        android:name="com.example.exemplomanha.ui.slideshow.SlideshowFragment"
+        android:label="@string/menu_slideshow"
+        tools:layout="@layout/fragment_slideshow" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.exemplomanha.ui.settings.SettingsFragment"
+        android:label="@string/menu_settings"
+        tools:layout="@layout/fragment_settings" />
+</navigation>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="hint_selecione_data">Selecione a Data</string>
+    <string name="hint_resultado_usuario">Resultado (Usuário)</string>
+    <string name="hint_resultado_banco">Resultado (Banco)</string>
+    <string name="label_data">Data: </string>
+    <string name="label_data_bd">Data BD: </string>
+</resources>
